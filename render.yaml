@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: joleszek
+    env: docker
+    plan: free
+    autoDeploy: true
